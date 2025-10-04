@@ -1,0 +1,17 @@
+.ak{
+    background-color: blueviolet;
+    text-align: center;
+    justify-content: center;
+}
+.ke{
+    background-color: aliceblue;
+    justify-content: center;
+    padding: 15px;
+}
+.sl{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100hv;
+    flex-direction: column;
+}

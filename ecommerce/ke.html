@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Login Page</title>
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <style>
+    body {
+      background-color: violet;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .login-container {
+      max-width: 400px;
+      margin: 80px auto;
+      padding: 50px;
+      background-color: white;
+      border-radius: 10px;
+    }
+    .login-title {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+  </style>
+</head>
+<body>
+  <div class="login-container">
+    <h2 class="login-title">Login</h2>
+    <form action="#" method="post">
+      <div class="form-group">
+        <label for="username"><i class="fa fa-user"></i> Username</label>
+        <input type="text" class="form-control" id="username" name="username" required>
+      </div>
+      <div class="form-group">
+        <label for="password"><i class="fa fa-lock"></i> Password</label>
+        <input type="password" class="form-control" id="password" name="password" required>
+      </div>
+      <button type="submit" class="btn btn-primary btn-block">Login</button>
+      <div class="text-center mt-4">
+  <p>Or continue with</p>
+  <button class="btn btn-outline-dark btn-block mb-2">
+    <i class="fab fa-google"></i> Continue with Google
+  </button>
+  <button class="btn btn-outline-primary btn-block mb-2">
+    <i class="fab fa-microsoft"></i> Continue with Microsoft
+  </button>
+  <button class="btn btn-outline-secondary btn-block">
+    <i class="fab fa-apple"></i> Continue with Apple
+  </button>
+</div>
+    </form>
+  </div>
+  <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
